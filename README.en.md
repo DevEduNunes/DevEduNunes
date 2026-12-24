@@ -1,4 +1,4 @@
-<a href="https://eduardonunes.dev/">
+<a href="https://eduardonunes.dev/?lang=en">
   <img src="assets/hero.en.svg" width="100%" alt="Eduardo Nunes, data analyst in Anápolis, Brazil. I turn data into decisions: Power BI dashboards, Microsoft Fabric pipelines and Python automation.">
 </a>
 
@@ -9,7 +9,7 @@
 
 I'm Eduardo, a data analyst and consultant. I take information scattered across spreadsheets, systems and folders and deliver something reliable that updates itself and helps people decide. I work from modeling to the final dashboard.
 
-**[Portfolio](https://eduardonunes.dev/)** · **[LinkedIn](https://www.linkedin.com/in/eduardonunesgoncalves/)** · **[Tools](https://eduardonunes.dev/Ferramentas/)**
+**[Portfolio](https://eduardonunes.dev/?lang=en)** · **[LinkedIn](https://www.linkedin.com/in/eduardonunesgoncalves/)** · **[Tools](https://eduardonunes.dev/Ferramentas/?lang=en)**
 
 ## Stack
 
@@ -31,8 +31,8 @@ Currently studying: **Data Engineering** and **Cybersecurity on TryHackMe**.
   <a href="https://github.com/DevEduNunes/Ferramentas/blob/main/README.en.md"><img src="assets/card-ferramentas.en.svg" width="410" alt="Ferramentas (tools): free, 100% in the browser, no sign-up"></a>
 </p>
 
-Live pages: [Org Tree](https://eduardonunes.dev/pbi-org-tree/) · [PDF Viewer](https://eduardonunes.dev/pdf-viewer/) · [HushRig](https://eduardonunes.dev/hushrig/) · [Tools](https://eduardonunes.dev/Ferramentas/)
+Live pages: [Org Tree](https://eduardonunes.dev/pbi-org-tree/?lang=en) · [PDF Viewer](https://eduardonunes.dev/pdf-viewer/?lang=en) · [HushRig](https://eduardonunes.dev/hushrig/?lang=en) · [Tools](https://eduardonunes.dev/Ferramentas/?lang=en)
 
 ## Contact
 
-[contato@eduardonunes.dev](mailto:contato@eduardonunes.dev) · [LinkedIn](https://www.linkedin.com/in/eduardonunesgoncalves/) · [eduardonunes.dev](https://eduardonunes.dev/)
+[contato@eduardonunes.dev](mailto:contato@eduardonunes.dev) · [LinkedIn](https://www.linkedin.com/in/eduardonunesgoncalves/) · [eduardonunes.dev](https://eduardonunes.dev/?lang=en)
