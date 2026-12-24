@@ -7,6 +7,8 @@
   <picture><source media="(max-width: 600px)" srcset="assets/hero.en.narrow.svg"><img src="assets/hero.en.svg" width="100%" alt="Eduardo Nunes, data analyst in Anápolis, Brazil. I turn data into decisions: Power BI dashboards, Microsoft Fabric pipelines and Python automation."></picture>
 </a>
 
+<br>
+
 I'm Eduardo, a data analyst and consultant. I take information scattered across spreadsheets, systems and folders and deliver something reliable that updates itself and helps people decide. I work from modeling to the final dashboard.
 
 **[Portfolio](https://eduardonunes.dev/?lang=en)** · **[LinkedIn](https://www.linkedin.com/in/eduardonunesgoncalves/)** · **[Tools](https://eduardonunes.dev/Ferramentas/?lang=en)**
@@ -30,4 +32,4 @@ Live pages: [Org Tree](https://eduardonunes.dev/pbi-org-tree/?lang=en) · [PDF V
 
 ## Contact
 
-[contato@eduardonunes.dev](mailto:contato@eduardonunes.dev) · [LinkedIn](https://www.linkedin.com/in/eduardonunesgoncalves/) · [eduardonunes.dev](https://eduardonunes.dev/?lang=en)
+[contato@eduardonunes.dev](mailto:contato@eduardonunes.dev)

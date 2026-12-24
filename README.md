@@ -7,6 +7,8 @@
   <picture><source media="(max-width: 600px)" srcset="assets/hero.narrow.svg"><img src="assets/hero.svg" width="100%" alt="Eduardo Nunes, analista de dados em Anápolis, GO. Transformo dados em decisões: painéis em Power BI, pipelines no Microsoft Fabric e automações em Python."></picture>
 </a>
 
+<br>
+
 Sou o Eduardo, analista e consultor de dados. Pego informação espalhada em planilhas, sistemas e pastas e entrego algo confiável, que se atualiza sozinho e ajuda quem precisa decidir. Trabalho da modelagem ao painel final.
 
 **[Portfólio](https://eduardonunes.dev/?lang=pt)** · **[LinkedIn](https://www.linkedin.com/in/eduardonunesgoncalves/)** · **[Ferramentas](https://eduardonunes.dev/Ferramentas/?lang=pt)**
@@ -30,4 +32,4 @@ Páginas no ar: [Org Tree](https://eduardonunes.dev/pbi-org-tree/?lang=pt) · [P
 
 ## Contato
 
-[contato@eduardonunes.dev](mailto:contato@eduardonunes.dev) · [LinkedIn](https://www.linkedin.com/in/eduardonunesgoncalves/) · [eduardonunes.dev](https://eduardonunes.dev/?lang=pt)
+[contato@eduardonunes.dev](mailto:contato@eduardonunes.dev)
