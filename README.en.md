@@ -1,5 +1,5 @@
 <a href="https://eduardonunes.dev/?lang=en">
-  <img src="assets/hero.en.svg" width="100%" alt="Eduardo Nunes, data analyst in Anápolis, Brazil. I turn data into decisions: Power BI dashboards, Microsoft Fabric pipelines and Python automation.">
+  <picture><source media="(max-width: 600px)" srcset="assets/hero.en.narrow.svg"><img src="assets/hero.en.svg" width="100%" alt="Eduardo Nunes, data analyst in Anápolis, Brazil. I turn data into decisions: Power BI dashboards, Microsoft Fabric pipelines and Python automation."></picture>
 </a>
 
 <p align="center">

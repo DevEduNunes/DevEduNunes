@@ -1,5 +1,5 @@
 <a href="https://eduardonunes.dev/?lang=pt">
-  <img src="assets/hero.svg" width="100%" alt="Eduardo Nunes, analista de dados em Anápolis, GO. Transformo dados em decisões: painéis em Power BI, pipelines no Microsoft Fabric e automações em Python.">
+  <picture><source media="(max-width: 600px)" srcset="assets/hero.narrow.svg"><img src="assets/hero.svg" width="100%" alt="Eduardo Nunes, analista de dados em Anápolis, GO. Transformo dados em decisões: painéis em Power BI, pipelines no Microsoft Fabric e automações em Python."></picture>
 </a>
 
 <p align="center">
