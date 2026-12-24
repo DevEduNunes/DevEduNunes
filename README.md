@@ -31,11 +31,3 @@ Páginas no ar: [Org Tree](https://eduardonunes.dev/pbi-org-tree/) · [PDF Viewe
 ## Contato
 
 [contato@eduardonunes.dev](mailto:contato@eduardonunes.dev) · [LinkedIn](https://www.linkedin.com/in/eduardonunesgoncalves/) · [eduardonunes.dev](https://eduardonunes.dev/)
-
-<br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DevEduNunes/DevEduNunes/output/minecraft-dark.gif">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DevEduNunes/DevEduNunes/output/minecraft.gif">
-  <img width="100%" alt="Animação: o gráfico de contribuições vira um mundo 2D de Minecraft onde o Steve minera os commits" src="https://raw.githubusercontent.com/DevEduNunes/DevEduNunes/output/minecraft.gif">
-</picture>

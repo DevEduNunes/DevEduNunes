@@ -28,11 +28,6 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Generate Minecraft world animation
-        run: python scripts/generate_minecraft.py dist
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
       - name: Push gifs to output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:
