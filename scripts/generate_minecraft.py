@@ -1,7 +1,7 @@
 """Generates a 2D Minecraft world GIF out of a GitHub user's contribution graph.
 
 The contribution graph is the underground: the surface row is dirt and grass,
-everything below is stone, and squares with commits are tinted green (the more
+everything below is stone, and squares with commits are tinted purple (the more
 commits, the darker). Steve follows the real crafting chain:
 
     chop a tree -> wooden pickaxe -> 3 cobblestone -> stone pickaxe
@@ -118,10 +118,10 @@ LOG = (102, 81, 51)
 GRASS = (95, 168, 62)
 ORE_COLORS = {"iron": (222, 184, 150), "diamond": (92, 235, 225)}
 MOSS = {
-    "light": [(155, 233, 168), (64, 196, 99), (48, 161, 78), (33, 110, 57)],
-    "dark": [(14, 68, 41), (0, 109, 50), (38, 166, 65), (57, 211, 83)],
+    "light": [(206, 189, 242), (165, 139, 230), (138, 91, 216), (90, 56, 150)],
+    "dark": [(58, 40, 96), (90, 56, 150), (138, 91, 216), (165, 139, 230)],
 }
-SKY_COLOR = {"light": (126, 192, 238), "dark": (14, 20, 44)}
+SKY_COLOR = {"light": (126, 192, 238), "dark": (9, 8, 13)}
 
 
 def shade(color, amount):
