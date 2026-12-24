@@ -1,11 +1,11 @@
+<p align="right">
+  <a href="https://github.com/DevEduNunes"><img src="assets/lang/pt-on.svg" height="24" alt="Português"></a>
+  <a href="https://github.com/DevEduNunes/DevEduNunes/blob/main/README.en.md"><img src="assets/lang/en.svg" height="24" alt="English"></a>
+</p>
+
 <a href="https://eduardonunes.dev/?lang=pt">
   <picture><source media="(max-width: 600px)" srcset="assets/hero.narrow.svg"><img src="assets/hero.svg" width="100%" alt="Eduardo Nunes, analista de dados em Anápolis, GO. Transformo dados em decisões: painéis em Power BI, pipelines no Microsoft Fabric e automações em Python."></picture>
 </a>
-
-<p align="center">
-  <a href="https://github.com/DevEduNunes"><img src="assets/lang/pt-on.svg" height="32" alt="Português"></a>
-  <a href="https://github.com/DevEduNunes/DevEduNunes/blob/main/README.en.md"><img src="assets/lang/en.svg" height="32" alt="English"></a>
-</p>
 
 Sou o Eduardo, analista e consultor de dados. Pego informação espalhada em planilhas, sistemas e pastas e entrego algo confiável, que se atualiza sozinho e ajuda quem precisa decidir. Trabalho da modelagem ao painel final.
 
@@ -13,12 +13,7 @@ Sou o Eduardo, analista e consultor de dados. Pego informação espalhada em pla
 
 ## Stack
 
-| Ferramenta | No que uso |
-| --- | --- |
-| **Power BI** | DAX e modelagem |
-| **Microsoft Fabric** | Lakehouse e pipelines |
-| **Python** | PySpark e automação |
-| **Excel** | Análise e rotinas |
+<picture><source media="(max-width: 600px)" srcset="assets/stack.narrow.svg"><img src="assets/stack.svg" width="100%" alt="Stack: Power BI, DAX e modelagem; Microsoft Fabric, Lakehouse e pipelines; Python, PySpark e automação; Excel, Análise e rotinas"></picture>
 
 Estudando agora: **Engenharia de Dados** e **Cybersecurity no TryHackMe**.
 

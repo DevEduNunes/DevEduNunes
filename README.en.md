@@ -1,11 +1,11 @@
+<p align="right">
+  <a href="https://github.com/DevEduNunes"><img src="assets/lang/pt.svg" height="24" alt="Português"></a>
+  <a href="https://github.com/DevEduNunes/DevEduNunes/blob/main/README.en.md"><img src="assets/lang/en-on.svg" height="24" alt="English"></a>
+</p>
+
 <a href="https://eduardonunes.dev/?lang=en">
   <picture><source media="(max-width: 600px)" srcset="assets/hero.en.narrow.svg"><img src="assets/hero.en.svg" width="100%" alt="Eduardo Nunes, data analyst in Anápolis, Brazil. I turn data into decisions: Power BI dashboards, Microsoft Fabric pipelines and Python automation."></picture>
 </a>
-
-<p align="center">
-  <a href="https://github.com/DevEduNunes"><img src="assets/lang/pt.svg" height="32" alt="Português"></a>
-  <a href="https://github.com/DevEduNunes/DevEduNunes/blob/main/README.en.md"><img src="assets/lang/en-on.svg" height="32" alt="English"></a>
-</p>
 
 I'm Eduardo, a data analyst and consultant. I take information scattered across spreadsheets, systems and folders and deliver something reliable that updates itself and helps people decide. I work from modeling to the final dashboard.
 
@@ -13,12 +13,7 @@ I'm Eduardo, a data analyst and consultant. I take information scattered across 
 
 ## Stack
 
-| Tool | What I use it for |
-| --- | --- |
-| **Power BI** | DAX and modeling |
-| **Microsoft Fabric** | Lakehouse and pipelines |
-| **Python** | PySpark and automation |
-| **Excel** | Analysis and routines |
+<picture><source media="(max-width: 600px)" srcset="assets/stack.en.narrow.svg"><img src="assets/stack.en.svg" width="100%" alt="Stack: Power BI, DAX and modeling; Microsoft Fabric, Lakehouse and pipelines; Python, PySpark and automation; Excel, Analysis and routines"></picture>
 
 Currently studying: **Data Engineering** and **Cybersecurity on TryHackMe**.
 
