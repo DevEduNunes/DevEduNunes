@@ -2,6 +2,11 @@
   <img src="assets/hero.svg" width="100%" alt="Eduardo Nunes, analista de dados em Anápolis, GO. Transformo dados em decisões: painéis em Power BI, pipelines no Microsoft Fabric e automações em Python.">
 </a>
 
+<p align="center">
+  <a href="https://github.com/DevEduNunes"><img src="assets/lang/pt-on.svg" height="32" alt="Português"></a>
+  <a href="https://github.com/DevEduNunes/DevEduNunes/blob/main/README.en.md"><img src="assets/lang/en.svg" height="32" alt="English"></a>
+</p>
+
 Sou o Eduardo, analista e consultor de dados. Pego informação espalhada em planilhas, sistemas e pastas e entrego algo confiável, que se atualiza sozinho e ajuda quem precisa decidir. Trabalho da modelagem ao painel final.
 
 **[Portfólio](https://eduardonunes.dev/)** · **[LinkedIn](https://www.linkedin.com/in/eduardonunesgoncalves/)** · **[Ferramentas](https://eduardonunes.dev/Ferramentas/)**
